@@ -24,3 +24,12 @@ gramide_csharp = { git = "https://github.com/O6lvl4/gramide-csharp", tag = "v0.1
 
 [trust]
 owners = ["github.com/o6lvl4"]
+
+[permissions]
+allow = ["FS.read", "FS.write", "IO.stdout", "IO.stderr", "Env.read", "Time", "Fan", "Abort"]
+fs = { read = ["*"], write = ["*"] }
+env = []
+
+[permissions.of.gramide]
+allow = ["FS.read", "FS.write", "IO.stdout", "IO.stderr", "Time", "Abort"]
+fs = { read = ["*"], write = ["*"] }
