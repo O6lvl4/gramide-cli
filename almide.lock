@@ -1,6 +1,6 @@
 # almide.lock — auto-generated, do not edit
 
-gramide = { git = "https://github.com/O6lvl4/gramide", ref = "v0.2.12", commit = "4766c32e0f2a70e1a54d0fa911c136ab79721273", sum = "h1:nMkezhxsGTeCARr1LAwI+bVn/Y1pFQ1wbhkQCQ13wnY=" }
+gramide = { git = "https://github.com/O6lvl4/gramide", ref = "v0.2.13", commit = "38039c85003c0df02d3e894421c52d72848343fd", sum = "h1:JnYnxQfZMa2W5aWLDYszTSUwS+Z+cOpJlIC5v/6a8VY=" }
 gramide_almide = { git = "https://github.com/O6lvl4/gramide-almide", ref = "v0.1.15", commit = "220022ac599fa05e00b3326e7d7e8ccac1b7183b", sum = "h1:kwwDuz3NePQ+CRyuSpTiyv8L5S/DaSMgg3XMgxry/SE=" }
 gramide_go = { git = "https://github.com/O6lvl4/gramide-go", ref = "v0.1.15", commit = "ad71313cb41b3d46b32efa732573ea1d6ed14015", sum = "h1:MwUn13KNEylekgtvXLqaPytK5K0kMsmZ6PTmhNJadmA=" }
 gramide_rust = { git = "https://github.com/O6lvl4/gramide-rust", ref = "v0.1.17", commit = "be0bd1280b3d2b7e67203471e7a58930bf4ecaef", sum = "h1:92HXVIbjgkf/M4ks98uvpnLIGSs6CKcXpF5sE1uAV8c=" }
@@ -15,3 +15,4 @@ gramide_lua = { git = "https://github.com/O6lvl4/gramide-lua", ref = "v0.1.1", c
 gramide_c = { git = "https://github.com/O6lvl4/gramide-c", ref = "v0.1.1", commit = "cdccb5d9144c9f5dd1e9d82aad9c5987ce43237c", sum = "h1:mZJrOQzaLvUFHjxOSycxbtNbxKsXmNns+yAn+qk1W9A=" }
 gramide_java = { git = "https://github.com/O6lvl4/gramide-java", ref = "v0.1.1", commit = "70a8772a73991be6f998d99a378201a85cd3b0df", sum = "h1:rxO/txXHZ9d3ybd6+MIfx4GHOQNkiiqzfZ67kQ2JVpU=" }
 gramide_csharp = { git = "https://github.com/O6lvl4/gramide-csharp", ref = "v0.1.1", commit = "645845cbc5fa2fa5423e98b85c1bdd8ab65ba9e2", sum = "h1:MWzHfx/2btaWeUySq14FI9Mip6UfH0JC0uQ4kq8E6Sc=" }
+"gramide@v0.2.12" = { git = "https://github.com/O6lvl4/gramide", ref = "v0.2.12", commit = "4766c32e0f2a70e1a54d0fa911c136ab79721273", sum = "h1:nMkezhxsGTeCARr1LAwI+bVn/Y1pFQ1wbhkQCQ13wnY=", unchecked = true }
